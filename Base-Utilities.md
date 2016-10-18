@@ -35,10 +35,10 @@ const { using } = require("demokit");
 Attributes
 * **selector** - The selector to look for.
 * **window (optional)** - The window to look in.
-* **timeout (optiona)** - A timeout in milliseconds after which to give up.
+* **timeout (optional)** - A timeout in milliseconds after which to give up.
 
 Similar to `<wait>`, but waits until `document.querySelector({ selector })` becomes visible on
-the page. If you leave the `window` out, it waits for the `selector` on the main page, otherwise
+the page. If you omit `window`, it waits for the `selector` on the main page, otherwise
 it will wait for it within the given window. You can also optionally pass a `timeout`.
 
 ```jsx
