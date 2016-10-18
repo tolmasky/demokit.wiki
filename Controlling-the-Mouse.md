@@ -22,13 +22,13 @@ Attributes
 ```jsx
 const { click } = require("demokit/mouse");
 
-// Click on the submit button in the duckduckgo window.
+// Click on the submit button in the DuckDuckGo window.
 <click window = "duckduckgo" selector = "input[type=submit]" />
 
 // Click the top left corner of the scene
 <click x = { 0 } y = { 0 } />
 
-// Click the top left corner of the duck duck go window
+// Click the top left corner of the DuckDuckGo window
 <click x = { 0 } y = { 0 } space = "duckduckgo" />
 ```
 
@@ -53,13 +53,13 @@ Attributes
 ```jsx
 const mouse = require("demokit/mouse");
 
-// Move the mouse to the submit button in the duckduckgo window.
+// Move the mouse to the submit button in the DuckDuckGo window.
 <mouse.move window = "duckduckgo" selector = "input[type=submit]" />
 
 // Move the mouse to the top left corner of the scene
 <mouse.move x = { 0 } y = { 0 } />
 
-// Move the mouse to the top left corner of the duck duck go window
+// Move the mouse to the top left corner of the DuckDuckGo window
 <mouse.move x = { 0 } y = { 0 } space = "duckduckgo" />
 ```
 
@@ -85,12 +85,12 @@ Attributes
 ```jsx
 const mouse = require("demokit/mouse");
 
-// Pretend to click on the submit button in the duckduckgo window.
+// Pretend to click on the submit button in the DuckDuckGo window.
 <mouse.effect window = "duckduckgo" selector = "input[type=submit]" />
 
 // Pretend to click the top left corner of the scene
 <mouse.effect x = { 0 } y = { 0 } />
 
-// Pretend to click the top left corner of the duck duck go window
+// Pretend to click the top left corner of the DuckDuckGo window
 <mouse.effect x = { 0 } y = { 0 } space = "duckduckgo" />
 ```
