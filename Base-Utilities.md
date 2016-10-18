@@ -17,7 +17,7 @@ module.exports =
 
 ### &lt;wait /&gt;
 
-The delay tag pauses the actions of the video for `delay` milliseconds. This can be useful for making
+The wait tag pauses the actions of the video for `delay` milliseconds. This can be useful for making
 actions feel more human.
 
 ```jsx
