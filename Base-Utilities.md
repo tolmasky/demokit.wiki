@@ -51,8 +51,8 @@ const { wait } = require("demokit");
 
 ###  &lt;using&gt; { children } &lt;/using&gt;
 
-The using tag incorporates the attributes passed to it into its child tags. Useful for example if
-you will be doing many operations on the same window and don't want to have to specify the window
+The using tag incorporates the attributes passed to it into its child tags. This is useful, if for example,
+you will be doing many operations on the same window and don't want to specify the window
 in every tag:
 
 ```jsx
