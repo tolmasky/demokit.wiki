@@ -11,8 +11,8 @@ Attributes
 * **dx (optional)** - A delta to move the clicking location x by.
 * **dy (optional)** - A delta to move the clicking location y by.
 
-* **x (optional)** - An x coordinate to click on
-* **y (optional)** - A y coordinate to click on
+* **x (optional)** - An x-coordinate to click on
+* **y (optional)** - A y-coordinate to click on
 * **space (defaults to Scene)** - The coordinate space to interpret the x and y in.
 
 * **move (defaults to true)** - Whether to move the mouse to the location first, otherwise an "invisible" click takes place.
@@ -46,8 +46,8 @@ Attributes
 * **dx (optional)** - A delta to move the clicking location x by.
 * **dy (optional)** - A delta to move the clicking location y by.
 
-* **x (optional)** - An x coordinate to click on
-* **y (optional)** - A y coordinate to click on
+* **x (optional)** - An x-coordinate to click on
+* **y (optional)** - A y-coordinate to click on
 * **space (defaults to Scene)** - The coordinate space to interpret the x and y in.
 
 ```jsx
@@ -78,8 +78,8 @@ Attributes
 * **dx (optional)** - A delta to move the clicking location x by.
 * **dy (optional)** - A delta to move the clicking location y by.
 
-* **x (optional)** - An x coordinate to click on
-* **y (optional)** - A y coordinate to click on
+* **x (optional)** - An x-coordinate to click on
+* **y (optional)** - A y-coordinate to click on
 * **space (defaults to Scene)** - The coordinate space to interpret the x and y in.
 
 ```jsx
