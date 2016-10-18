@@ -1,7 +1,7 @@
 ### &lt;window&gt;
 
 Creates a window in the scene that you can reference for later actions. You populate the window
-contents with HTML from a file (or remote URL). Afterwards, you can pass the id of this window
+contents with HTML from a file (or remote URL). Afterwards, you can pass the `id` of this window
 to many of the other actions to specify that they should take place in this window.
 
 Attributes
@@ -44,7 +44,7 @@ const terminal = require("demokit/window/terminal");
 ### &lt;editor&gt;
 
 A window prepopulated to appear like a code editor. You can interact with it normally with type as it uses
-code-mirror.
+`code-mirror`.
 
 Attributes
 
