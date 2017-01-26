@@ -65,3 +65,17 @@ const { using } = require("demokit");
     <click selector = "input[type=submit]" />
 </using>
 ```
+
+###  &lt;group&gt; { children } &lt;/group&gt;
+
+Execute all children in parallel and proceed after they are all complete.
+
+```jsx
+const { group } = require("demokit");
+
+// Each of the children normally take a window attribute.
+<group animate = { true }>
+    <window.style id = "documentation-code-editor" x = { 337 } />
+    <window.style id = "documentation-browser" x = { 832 } />
+</group>
+```
