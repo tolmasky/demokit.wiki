@@ -66,6 +66,8 @@ const { using } = require("demokit");
 </using>
 ```
 
+---
+
 ###  &lt;group&gt; { children } &lt;/group&gt;
 
 Execute all children in parallel and proceed after they are all complete.
